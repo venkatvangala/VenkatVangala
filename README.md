@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Venkat Vangala 👋
 
-<!--
-**venkatvangala/VenkatVangala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (Data Science) student and AI Data Associate focused on building reliable **Python & SQL data pipelines**, **FastAPI services**, and **ML annotation quality workflows**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech Stack
+- **Languages & Querying:** Python, SQL
+- **Data & Backend:** Pandas, Openpyxl, Regex, FastAPI
+- **Tools & Workflow:** Git, GitHub, MS Excel
+
+---
+
+### 📌 Featured Project
+- **[Annotation Disagreement Analyzer](https://github.com/venkatvangala/annotation-disagreement-analyzer)** — Automated pipeline to detect, quantify, and analyze inter-annotator disagreement across labeling workflows.
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com) *(replace with your LinkedIn URL)*
+- **Email:** your.email@example.com *(or remove this line if you prefer keeping it private)*
