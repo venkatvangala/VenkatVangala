@@ -19,5 +19,7 @@ Computer Science (Data Science) student and AI Data Associate focused on buildin
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com) *(replace with your LinkedIn URL)*
-- **Email:** your.email@example.com *(or remove this line if you prefer keeping it private)*
+- **LinkedIn:** www.linkedin.com/in/venkat-vangala-767204311
+
+
+
