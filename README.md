@@ -2,6 +2,8 @@
 
 Computer Science (Data Science) student and AI Data Associate focused on building reliable **Python & SQL data pipelines**, **FastAPI services**, and **ML annotation quality workflows**.
 
+![Space Shooter Contribution Graph](game.gif)
+
 ---
 
 ### 🔧 Tech Stack
